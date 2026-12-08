@@ -35,7 +35,7 @@
           pythonPackages.hatchling
         ];
 
-        propagatedBuildInputs = with pkgs; [
+        propagatedBuildInputs = with pythonPackages; [
           pygments
           scipy
           pydub
@@ -56,11 +56,11 @@
           networkx
           screeninfo
           skia-pathops
-          python312Packages.srt
+          srt
           svgelements
           tqdm
           typing-extensions
-          python312Packages.watchdog
+          watchdog
         ];
       };
 
@@ -71,7 +71,7 @@
           owner = "Getting-to-One";
           repo = "manim_utils";
           rev = "main";
-          hash = "sha256-OsIR+u+x8bVk86Ocugzl4waEnlV/k2KBuevcOAO0Yl8=";
+          hash = "sha256-G8h8+R2JLqHV1MEtHa2D9wJawYELrHU2EXL0oQyF6eE=";
         };
         doCheck = false;
         format = "pyproject";
